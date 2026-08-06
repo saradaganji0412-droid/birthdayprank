@@ -1,0 +1,319 @@
+body{
+
+margin:0;
+
+padding:0;
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+
+overflow:hidden;
+
+font-family:Arial;
+
+}
+
+.container{
+
+text-align:center;
+
+}
+
+button{
+
+padding:18px 45px;
+
+font-size:22px;
+
+border:none;
+
+border-radius:40px;
+
+background:#ff4081;
+
+color:white;
+
+cursor:pointer;
+
+position:absolute;
+
+transition:.3s;
+
+}
+
+#card{
+
+    display:none;
+
+    position:absolute;
+
+    width:90%;
+    
+    max-width:500px;
+
+    padding:30px;
+
+    background:white;
+
+    border-radius:20px;
+
+    box-shadow:0 0 30px rgba(0,0,0,.3);
+
+    text-align:center;
+
+    animation:zoom 1s;
+    
+    box-sizing:border-box;
+
+}
+
+#photo{
+    width:min(220px,60vw);
+    height:min(220px,60vw);
+    border-radius:50%;
+    border:8px solid hotpink;
+    object-fit:cover;
+    display:block;
+    margin:10px auto 0;
+    box-sizing:border-box;
+}
+
+#cake{
+
+    width:150px;
+
+    display:block;
+
+    position:relative;
+
+    margin:-115px auto -65px;
+
+    z-index:20;
+
+    animation:cakeZoom 1.5s ease;
+
+    filter:drop-shadow(0 8px 18px rgba(0,0,0,.25));
+
+}
+
+.birthday-card{
+    position:relative;
+}
+
+#leftPopper,
+#rightPopper{
+    position:absolute;
+    font-size:60px;
+    opacity:0;
+    transition:0.4s;
+    z-index:100;
+}
+
+#leftPopper{
+    left:-60px;
+    top:170px;
+    transform:rotate(-30deg);
+}
+
+#rightPopper{
+    right:-60px;
+    top:170px;
+    transform:rotate(30deg);
+}
+
+#card h1{
+
+color:#ff0066;
+
+}
+
+#card p{
+
+    font-size:20px;
+
+    margin:0;
+
+    line-height:1.4;
+
+}
+
+
+@keyframes zoom{
+
+0%{
+
+transform:scale(0);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+.party{
+    position:absolute;
+    font-size:60px;
+    animation:pop 1s ease;
+}
+
+.left{
+    left:-70px;
+    top:120px;
+}
+
+.right{
+    right:-70px;
+    top:120px;
+}
+
+@keyframes pop{
+    0%{
+        transform:scale(0) rotate(0deg);
+    }
+
+    100%{
+        transform:scale(1) rotate(25deg);
+    }
+} 
+
+.balloon{
+
+width:70px;
+
+height:90px;
+
+background:red;
+
+border-radius:50%;
+
+position:absolute;
+
+animation:float 7s infinite;
+
+}
+
+.b1{
+
+left:10%;
+
+background:#ff1744;
+
+}
+
+.b2{
+
+left:30%;
+
+background:#ffeb3b;
+
+}
+
+.b3{
+
+left:55%;
+
+background:#4caf50;
+
+}
+
+.b4{
+
+left:75%;
+
+background:#03a9f4;
+
+}
+
+.b5{
+
+left:90%;
+
+background:#ff4081;
+
+}
+
+@keyframes float{
+
+0%{
+
+bottom:-150px;
+
+}
+
+100%{
+
+bottom:120%;
+
+}
+
+
+}
+/* ================= VIDEO PAGE ================= */
+
+#videoPage{
+
+    display:none;
+
+    position:fixed;
+
+    top:0;
+    right:0;
+    bottom:0;
+    left:0;
+
+    width:100vw;
+    height:100vh;
+
+    background:black;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+}
+
+#prankVideo{
+
+    position:absolute; 
+
+    top:0;
+    left:0;
+
+    width:100vw;
+    height:100vh;
+
+    object-fit:cover;
+
+    background:black;
+
+}
+@keyframes cakeZoom{
+
+    0%{
+        transform:scale(0) rotate(-10deg);
+        opacity:0;
+    }
+
+    60%{
+        transform:scale(1.1) rotate(5deg);
+    }
+
+    100%{
+        transform:scale(1);
+        opacity:1;
+    }
+
+}
